@@ -1,0 +1,8 @@
+﻿{
+    "private":  true,
+    "name":  "zelyx-frontend",
+    "version":  "0.1.0",
+    "scripts":  {
+                    "start":  "echo \u0027start zelyx-frontend\u0027"
+                }
+}
